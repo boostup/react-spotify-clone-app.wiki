@@ -1,0 +1,12 @@
+- Spotify Remote Control: ability to control what Spotify is playing from this app, when any of the user's devices is actually active, by playing music, controlling volume, play/pause, skip back and forth, repeat & shuffle, adding tracks to the playing queue
+- Display the playing track information on the remote control
+- Search the Spotify database for Artists, Albums and Playlists
+- Like/Unlike Playlists, Albums and tracks
+- Display the user's top, recent, and liked tracks in the home page
+- Add tracks to a playlist
+- CRUD operations on playlists detailed information, and on track contents & track display order
+- Get a radio based on a tracke
+- Save the radio tracks to a playlist
+- Copy the link of a track to share it
+- Display the contents (info and tracks) of any playlist or albums available on Spotify
+- Night Mode compliant
