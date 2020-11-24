@@ -3,7 +3,7 @@
 ### Hover states
 - [ ] Remove all hover states for playlist and album covers, tracks, etc 
 
-## PWA** 
+## PWA
 
 ### Offline capabilities
 - [ ] CRUD operations on playlists which synchronize with the realtime cloud-based Firestore
