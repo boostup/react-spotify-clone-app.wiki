@@ -1,13 +1,16 @@
-## General
+## Mobile & Touch
 
-- [x] improve the quality and compression of Spotify logos
-  - [x] use it instead of the current files
-- [ ] mobile-friendly pass
-- [ ] PWA
-- [ ] Unit Testing
-- [x] Netlify hosting
+### Hover states
+- [ ] Remove all hover states for playlist and album covers, tracks, etc 
+
+## PWA** 
+
+### Offline capabilities
+- [ ] CRUD operations on playlists which synchronize with the realtime cloud-based Firestore
 
 ## About navigation
+- [x] private routes
+- [ ] route animated transitions ?
 - [ ] getting onto a new page must systematically scroll the `Body` component back to top (using an `anchor` tag and a `useRef` + `.scrollTo()` should do it)
 
 ## Header
@@ -51,6 +54,7 @@ Using the spotify API, implement the following functionalities :
 
 ### Search Page
 
+- [ ] have the virtual keyboard Not appear on search page if search results are already in the page
 - [x] User types search terms in the search field
 - [x] Results will be displayed for Albums, Artists and Playlists 
 
