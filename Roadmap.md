@@ -7,6 +7,13 @@
 - [ ] Unit Testing
 - [x] Netlify hosting
 
+## About navigation
+- [ ] getting onto a new page must systematically scroll the `Body` component back to top (using an `anchor` tag and a `useRef` + `.scrollTo()` should do it)
+
+## Header
+- [ ] Clicking on the header scrolls back to top
+- [x] have the header background be totally transparent at load, and when scrolling, have a smooth animation to provide a translucide BG => https://stackoverflow.com/questions/29725828/update-style-of-a-component-onscroll-in-react-js
+
 ## Home page
  - [x] the user's recent tracks, 
  - [x] the user's top tracks, 
@@ -42,11 +49,6 @@ Using the spotify API, implement the following functionalities :
 - [x] repeat
 - queue button => the API does not allow to retrieve this information, but it is possible to add a track to the queue
 
-
-## Header
-
-- [x] have the header background be totally transparent at load, and when scrolling, have a smooth animation to provide a translucide BG => https://stackoverflow.com/questions/29725828/update-style-of-a-component-onscroll-in-react-js
-
 ### Search Page
 
 - [x] User types search terms in the search field
@@ -73,6 +75,8 @@ Using the spotify API, implement the following functionalities :
 - [x] clicking on a playlist => navigates to ~~`PlaylistPage`~~ `ItemPage` component
 
 ## `ItemPage` component
+
+- [ ] Infinite loading of tracks
 
 This component must be composed of :
 
@@ -117,6 +121,8 @@ Clicking this icon starts playing the playlist or album on display :
 - [ ] click on the heart toggle to place the track in the `saved tracks` list
 
 ## `TrackList` component
+
+- [ ] Have a Selected state for the track actually playing
 - [x] displays the tracks of the playlist or album on display
    - [ ] drag and drop to re-order
    - [ ] multiple row selection for saving as playlist or to add to an existing playlist
@@ -169,9 +175,8 @@ In order top-bottom:
 
 ## Loader
 - [x] Use [this animation](https://codepen.io/b00stup/pen/jOrxxQy) 
-     - [ ] once per session only
-- [ ] Use only the logo part of this animation has the loader while components are fetching remote data
+     - [x] once per session only
+- [x] Use only the logo part of this animation has the loader while components are fetching remote data
 
-## About navigation
-- [ ] getting onto a new page must systematically scroll the `Body` component back to top (using an `anchor` tag and a `useRef` + `.scrollTo()` should do it)
+
 
