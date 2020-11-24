@@ -9,9 +9,9 @@
 - [ ] CRUD operations on playlists which synchronize with the realtime cloud-based Firestore
 
 ## About navigation
-- [x] private routes
 - [ ] route animated transitions ?
-- [ ] getting onto a new page must systematically scroll the `Body` component back to top (using an `anchor` tag and a `useRef` + `.scrollTo()` should do it)
+- [x] private routes
+- [x] getting onto a new page must systematically scroll the `Body` component back to top 
 
 ## Header
 - [ ] Clicking on the header scrolls back to top
