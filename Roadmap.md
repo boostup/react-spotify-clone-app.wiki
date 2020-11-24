@@ -14,7 +14,7 @@
 - [x] getting onto a new page must systematically scroll the `Body` component back to top 
 
 ## Header
-- [ ] Clicking on the header scrolls back to top
+- [x] Clicking on the header scrolls back to top
 - [x] have the header background be totally transparent at load, and when scrolling, have a smooth animation to provide a translucide BG => https://stackoverflow.com/questions/29725828/update-style-of-a-component-onscroll-in-react-js
 
 ## Home page
