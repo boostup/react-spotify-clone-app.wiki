@@ -1,5 +1,8 @@
 ## Mobile & Touch
 
+- [ ] have the virtual keyboard NOT appear on search page if search results are already in the page
+- [x] Clicking on the header scrolls back to top
+
 ### Hover states
 - [ ] Remove all hover states for playlist and album covers, tracks, etc 
 
@@ -14,7 +17,6 @@
 - [x] getting onto a new page must systematically scroll the `Body` component back to top 
 
 ## Header
-- [x] Clicking on the header scrolls back to top
 - [x] have the header background be totally transparent at load, and when scrolling, have a smooth animation to provide a translucide BG => https://stackoverflow.com/questions/29725828/update-style-of-a-component-onscroll-in-react-js
 
 ## Home page
@@ -54,7 +56,6 @@ Using the spotify API, implement the following functionalities :
 
 ### Search Page
 
-- [ ] have the virtual keyboard Not appear on search page if search results are already in the page
 - [x] User types search terms in the search field
 - [x] Results will be displayed for Albums, Artists and Playlists 
 
