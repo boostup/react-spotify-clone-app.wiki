@@ -7,3 +7,7 @@
 - **Fine-grain exception handling** : Any exception thrown during runtime, including API calls exceptions, are handled gracefully and in a user-friendly fashion.
 
 - **Spotify Login** + integration of **Web API** & **PlaybackState SDK** (in Beta as I write this on 20/11/2020)
+
+- Responsive design and touch friendly (👷 under construction)
+
+- **PWA** : has offline capabilities such as CRUD operations on playlists which synchronize with the realtime cloud-based Firestore (🚧 under construction)
