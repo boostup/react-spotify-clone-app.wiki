@@ -3,16 +3,7 @@
 - [ ] have the virtual keyboard NOT appear on search page if search results are already in the page
 - [x] Clicking on the header scrolls back to top
 
-### Hover states
-- [ ] Remove all hover states for playlist and album covers, tracks, etc 
-
-## PWA
-
-### Offline capabilities
-- [ ] CRUD operations on playlists which synchronize with the realtime cloud-based Firestore
-
 ## About navigation
-- [ ] route animated transitions ?
 - [x] private routes
 - [x] getting onto a new page must systematically scroll the `Body` component back to top 
 
@@ -37,22 +28,8 @@ When a track is clicked and none of the user's devices are active, the spotify a
 
 - [ ] Must also warn the potential recruiter/user that the Spotify Web Playback API is in Beta at the moment, and that breaking changes can happen at any time
 
-### Volume slider
 
-- [x] have the volume icon change according to the volume => **In fact, when volume is changed from the app, other Spotify client apps reflect the change, but I have decided that the volume of my app should be independent to provide a guaranteed control of volume by the user (to avoid potential loud music playing as spotify defaults to 100% loudness)**
 
-### Player buttons
-
-**Note** : remember that currently the Spotify auth uses no scope.  They will be needed to use the remote control functionalities I suppose.
-
-Using the spotify API, implement the following functionalities :
-
-- [x] shuffle
-- [x] previous
-- [x] play
-- [x] next
-- [x] repeat
-- queue button => the API does not allow to retrieve this information, but it is possible to add a track to the queue
 
 ### Search Page
 
@@ -71,9 +48,8 @@ Using the spotify API, implement the following functionalities :
 ---
 
 ## Sidebar
-- [ ] make sidebar a material ui responsive drawer drawer
-- [ ] infinite loading of playlists
-- [ ] ellipsis for playlists names (materialUI )
+
+- [x] ellipsis for playlists names (materialUI )
 - [x] clicking on `home` icon => navigates to ~~`PlaylistPage`~~  `HomePage` component
 - [x] clicking on `search` icon => navigates to `SearchPage`
 - [x] clicking on `library` icon => Library Page
@@ -89,12 +65,9 @@ This component must be composed of :
   - [x] ~~`PlaylistToolbar`~~ `ItemToolbar` component
   - [x] `TrackList` component
 
-- [ ] __If Item on display is a **playlist** __,
-    - [ ] CRUD operations on playlist detailed information.  **Note**: user must be the owner of the playlist ot be able to do so though
 - [ ] __If Item on display is a **Album** __
-    - [ ] CRUD operations must be disabled
-    - [ ] Track reordering must be disabled
-    - [ ] data specific to album to display :
+
+      - [ ] data specific to album to display :
           - album_type
           - genres -> [].join(",") just like `Artists` component
           - artists
@@ -114,12 +87,17 @@ Clicking this icon starts playing the playlist or album on display :
 ### Heart Icon toggle
 
 #### in `ItemPage` >  `ItemToolbar`
+
 - [ ] __If Item on display is a **playlist** __, clicking on this toggle follows/unfollows it (according to the Spotify API)
-- [ ] is owner -> don't diplay heart
-- [ ] if not owner -> isFollower : yes/ no => determine the status of the heart toggle
-- [ ] when playlist is followed, it must appear in the list of user's playlist (sidebar & user library)
+    - [ ] is owner -> don't diplay heart
+    - [ ] if not owner -> isFollower : yes/ no => determine the status of the heart toggle
+
+    - [ ] when playlist is followed, it must appear in the list of user's playlist (sidebar & user library)
+
 - [ ] __if Item on display is an **album** __, clicking on this toggle saves/unsaves it (according to the Spotify API)
+
     - **Note**: this saved album will not actually show anywhere in the app, unless a new section of saved albums is available somewhere in the app => the API wrapper method `getMySavedAlbums` allows to easily obtain this list of albums.
+
 - [ ] animate the heart svg on toggle ? I did come accross the spotify heart animation some months ago, but I could find it again...so sad !!!
 
 #### in `TrackRow`
@@ -129,8 +107,6 @@ Clicking this icon starts playing the playlist or album on display :
 
 - [ ] Have a Selected state for the track actually playing
 - [x] displays the tracks of the playlist or album on display
-   - [ ] drag and drop to re-order
-   - [ ] multiple row selection for saving as playlist or to add to an existing playlist
 
 ## `TrackRow` component
 From any page that displays tracks, users can :
@@ -157,7 +133,6 @@ In order top-bottom:
 - [ ] provide option to create new playlist from featured tracks.  **Note** : prior to implementation, check on the number of http requests this would potentially launch, ie, does the API require a call for each track, or can several tracks be added though a single API call ?
 
 ## `UserLibraryPage`
-- [ ] infinite loading for playlists
 - [x] this page displays a list of user's playlists represented by the `ItemCover` component
 - [x] Clicking on a playlist => navigates to `ItemPage`  component
 
