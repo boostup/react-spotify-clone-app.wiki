@@ -58,8 +58,6 @@ When a track is clicked and none of the user's devices are active, the spotify a
 
 ## `ItemPage` component
 
-- [ ] Infinite loading of tracks
-
 This component must be composed of :
 
   - [x] ~~`PlaylistBanner`~~ `ItemBanner` component
@@ -106,7 +104,8 @@ Clicking this icon starts playing the playlist or album on display :
 
 ## `TrackList` component
 
-- [ ] Have a Selected state for the track actually playing
+- [ ] virtualized list
+- [ ] have a Selected state for the track actually playing
 - [x] displays the tracks of the playlist or album on display
 
 ## `TrackRow` component
