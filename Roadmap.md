@@ -19,15 +19,11 @@
 ## Footer
 
 When a track is clicked and none of the user's devices are active, the spotify api throws an exception with the following message : "status" : 404,↵    "message" : "Player command failed: No active device found" 
-  - [ ] leverage this exception to contextually explain to the user that: 
-        - Spotify must be playing music in some other device, using the same account they signed in, into my app
-        - Also explain that Spotify account type must be premium (restricted by Spotify commercial policy and enforced through API response)
-    - [ ] will display the message to the user at that point, meaning, when any of the remote control button are pressed and an exception is thrown by the API.
-    - [ ] should this message be restricted once per session only, or everytime this happens ?
-    - [ ] Must modify code because currently the message is displayed only when PLAY button is pressed (in `SpotifyRemoteControl` component)
-    - [ ] Modify code so that the Remote Control Playing Track area appears not only when receving websocket update via the Playback SDK, but also when any track is clicked, IF the above API exception is not caught.
-
-- [ ] Must also warn the potential recruiter/user that the Spotify Web Playback API is in Beta at the moment, and that breaking changes can happen at any time
+  - [x] leverage this exception to contextually explain to the user that: 
+        - [x] Spotify must be playing music in some other device, using the same account they signed in, into my app
+        - [x] Also explain that Spotify account type must be premium (restricted by Spotify commercial policy and enforced through API response)
+    - [x] will display the message to the user at that point, meaning, when any of the remote control button are pressed and an exception is thrown by the API.
+    - [x] Must modify code because currently the message is displayed only when PLAY button is pressed (in `SpotifyRemoteControl` component)
 
 ### Search Page
 
