@@ -1,7 +1,8 @@
 ## Mobile & Touch
 
+- [ ] hover states: remove all hover states for playlist and album covers, tracks, etc 
 - [ ] have the virtual keyboard NOT appear on search page if search results are already in the page
-- [x] Clicking on the header scrolls back to top
+- [x] clicking on the header scrolls back to top
 
 ## About navigation
 - [x] private routes
