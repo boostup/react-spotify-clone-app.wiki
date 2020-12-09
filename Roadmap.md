@@ -29,9 +29,6 @@ When a track is clicked and none of the user's devices are active, the spotify a
 
 - [ ] Must also warn the potential recruiter/user that the Spotify Web Playback API is in Beta at the moment, and that breaking changes can happen at any time
 
-
-
-
 ### Search Page
 
 - [x] User types search terms in the search field
@@ -45,8 +42,6 @@ When a track is clicked and none of the user's devices are active, the spotify a
 
 #### Playlists Results
 - [x] Clicking on an playlist navigates to the ~~`PlaylistPage`~~ `ItemPage` component => `/album/:id`
-
----
 
 ## Sidebar
 
@@ -87,42 +82,41 @@ Clicking this icon starts playing the playlist or album on display :
 
 #### in `ItemPage` >  `ItemToolbar`
 
-- [ ] __If Item on display is a **playlist** __, clicking on this toggle follows/unfollows it (according to the Spotify API)
-    - [ ] is owner -> don't diplay heart
-    - [ ] if not owner -> isFollower : yes/ no => determine the status of the heart toggle
+- [x] __If Item on display is a **playlist** __, clicking on this toggle follows/unfollows it (according to the Spotify API)
+    - [x] is owner -> don't diplay heart
+    - [x] if not owner -> isFollower : yes/ no => determine the status of the heart toggle
 
-    - [ ] when playlist is followed, it must appear in the list of user's playlist (sidebar & user library)
+    - [x] when playlist is followed, it must appear in the list of user's playlist (sidebar & user library)
 
-- [ ] __if Item on display is an **album** __, clicking on this toggle saves/unsaves it (according to the Spotify API)
+- [x] __if Item on display is an **album** __, clicking on this toggle saves/unsaves it (according to the Spotify API)
 
-    - **Note**: this saved album will not actually show anywhere in the app, unless a new section of saved albums is available somewhere in the app => the API wrapper method `getMySavedAlbums` allows to easily obtain this list of albums.
+    - [ ] **Note**: this saved album will not actually show anywhere in the app, unless a new section of saved albums is available somewhere in the app => the API wrapper method `getMySavedAlbums` allows to easily obtain this list of albums.
 
-- [ ] animate the heart svg on toggle ? I did come accross the spotify heart animation some months ago, but I could find it again...so sad !!!
+- [x] animate the heart svg on toggle ? 
 
 #### in `TrackRow`
-- [ ] click on the heart toggle to place the track in the `saved tracks` list
+- [x] click on the heart toggle to place the track in the `saved tracks` list
 
 ## `TrackList` component
 
 - [ ] virtualized list
-- [ ] have a Selected state for the track actually playing
+- [ ] have a `Selected` state for the track actually playing
 - [x] displays the tracks of the playlist or album on display
 
 ## `TrackRow` component
 From any page that displays tracks, users can :
 - [x] click the track to start playing it
     - [ ] loads it in the Track area of the remote control 
-- [ ] click on the more icon to choose an action 
+- [x] click on the more icon to choose an action 
 
 ### More Icon actions 
 
 In order top-bottom: 
-- [ ] Add to saved tracks
 - [ ] Add to playlist -> a playlist selector must allow for this
-- [ ] Add to queue
-- [ ] create new `radio + featured` page
-    - [ ] radio section based on selected track
-    - [ ] display track title radio was based on
+- [x] Add to queue
+- [x] create new `featured` page 
+    - [x] display track title radio was based on
+    - [x] section to display the list of recommended tracks
 - [ ] Copy track link to clipboard (React provides Synthetic events for this BTW) 
 
 ## `PlaylistSelector`
@@ -133,8 +127,11 @@ In order top-bottom:
 - [ ] provide option to create new playlist from featured tracks.  **Note** : prior to implementation, check on the number of http requests this would potentially launch, ie, does the API require a call for each track, or can several tracks be added though a single API call ?
 
 ## `UserLibraryPage`
-- [x] this page displays a list of user's playlists represented by the `ItemCover` component
-- [x] Clicking on a playlist => navigates to `ItemPage`  component
+- this page displays:
+    - [x] a list of user's playlists (created + followed playlists)
+    - [x] a list of user's saved albums
+
+- [x] Clicking on a playlist or an album => navigates to `ItemPage` component
 
 ## `ItemCover` component
 
