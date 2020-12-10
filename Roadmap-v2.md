@@ -35,10 +35,26 @@ Using the spotify API, implement the following functionalities :
           - release_date
           - tracks.items
 
+
 ## `TrackList` component
 
+- [ ] virtualized list
+- [ ] have a `Selected` state for the track actually playing
 - [ ] drag and drop to re-order
 - [ ] multiple row selection for saving as playlist or to add to an existing playlist
+
+### More Icon actions 
+
+- [ ] Add to playlist -> a playlist selector must allow for this
+- [ ] Copy track link to clipboard (React provides Synthetic events for this BTW) 
+
+## `PlaylistSelector`
+
+- [ ] Display a list of user's owned playlists to chose from, for adding tracks to it
+- [ ] Provides the option to create a new playlist to add the tracks to
+
+## `FeaturedPage`
+- [ ] provide option to create new playlist from featured tracks.  **Note** : prior to implementation, check on the number of http requests this would potentially launch, ie, does the API require a call for each track, or can several tracks be added though a single API call ?
 
 ## PWA
 
