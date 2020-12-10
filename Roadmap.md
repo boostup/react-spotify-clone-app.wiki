@@ -1,16 +1,16 @@
 ## Mobile & Touch
 
-- [ ] app to be fully functional on mobile and tablet through responsive design
-    - [ ] Header
-    - [ ] Sidebar
+- app to be fully functional on mobile and tablet through responsive design
+    - [x] Header
+    - [x] Sidebar
     - [ ] Footer/Remote Control
     - [ ] Login page
     - [x] Home page
     - [x] Featured page
     - [x] Item page
     - [ ] Not found page
-    - [ ] Search page
-    - [ ] User library page
+    - [x] Search page
+    - [x] User library page
 
 - [ ] hover states: remove all hover states for playlist and album covers, tracks, etc 
 - [ ] have the virtual keyboard NOT appear on search page if search results are already in the page
