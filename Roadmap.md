@@ -1,8 +1,8 @@
 for Roadmap v2 (additional features), [check this page](https://github.com/boostup/react-spotify-clone-app/wiki/Roadmap-v2)
 
-# Table of progress :
+## Responsive Design - table of progress :
 
-| Section | Mobile  | Tablet  | Destop |
+| Section | small screens up to 600px  | medium screens up to 1280px  | higher resolution screens |
 |---------|:-------:|:-------:|:-------:|
 |  Header | x  | x  |x  |
 |  Sidebar| x | x  |x  |
