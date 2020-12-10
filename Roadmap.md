@@ -2,7 +2,7 @@ for Roadmap v2 (additional features), [check this page](https://github.com/boost
 
 ## Responsive Design - table of progress
 
-For details on responsive breakpoints, check [this page](https://material-ui.com/customization/breakpoints/) on the material-ui documentation.
+For details on responsive breakpoints, check [this page](https://material-ui.com/customization/breakpoints/#default-breakpoints) on the material-ui documentation.
 
 | Section | small screens up to 600px  | medium screens up to 1280px  | higher resolution screens |
 |---------|:-------:|:-------:|:-------:|
