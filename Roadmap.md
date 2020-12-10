@@ -13,7 +13,7 @@ Table of progress :
 |  Home page | x  |   |
 |  Featured page | x  |   |
 |  Item page | x  |   |
-|  Not found page |   |   |
+|  Not found page | x  |   |
 |  Search page | x  |   |
 |  User Lib page | x  |   |
 
