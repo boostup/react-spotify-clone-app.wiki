@@ -55,18 +55,6 @@ This component must be composed of :
   - [x] ~~`PlaylistToolbar`~~ `ItemToolbar` component
   - [x] `TrackList` component
 
-- [ ] __If Item on display is a **Album** __
-
-      - [ ] data specific to album to display :
-          - album_type
-          - genres -> [].join(",") just like `Artists` component
-          - artists
-          - label
-          - release_date
-          - tracks.items
- - [x] needs a new async action to get its data 
-
-
 ## `ItemToolbar`component
 
 ### Play Icon 
