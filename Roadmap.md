@@ -1,6 +1,6 @@
 ## Mobile, Tablet & Touch
 
-- app to be fully functional on mobile and tablet through responsive design
+App to be fully functional on mobile and tablet through responsive design
 
 
 | Section | Mobile  | Tablet  |
