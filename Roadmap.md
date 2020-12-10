@@ -1,4 +1,4 @@
-## Mobile & Touch
+## Mobile, Tablet & Touch
 
 - app to be fully functional on mobile and tablet through responsive design
 
