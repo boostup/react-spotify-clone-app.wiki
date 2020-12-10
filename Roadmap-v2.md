@@ -72,10 +72,12 @@ import ContextualMenu from "components/ContextualMenu";
           - release_date
           - tracks.items
 
+## `Sidebar` component
+- [ ] virtualize the list of options [working example 1: codesanbox](https://codesandbox.io/s/bvaughnreact-window-fixed-size-list-vertical-forked-6r7bu) | [working example 2: repo](https://github.com/boostup/material-ui-playground)
 
 ## `TrackList` component
 
-- [ ] virtualized list
+- [ ] virtualize the list of tracks
 - [ ] have a `Selected` state for the track actually playing
 - [ ] drag and drop to re-order
 - [ ] multiple row selection for saving as playlist or to add to an existing playlist
