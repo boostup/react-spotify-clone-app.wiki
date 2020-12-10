@@ -2,6 +2,7 @@
 
 App to be fully functional on mobile and tablet through responsive design
 
+Table of progress :
 
 | Section | Mobile  | Tablet  |
 |---------|:-------:|:-------:|
