@@ -111,6 +111,7 @@ import ShareIcon from "@material-ui/icons/Share";
 
 - [ ] Display a list of user's owned playlists to chose from, for adding tracks to it
 - [ ] Provides the option to create a new playlist to add the tracks to
+- [ ] Take [this demo](https://github.com/boostup/react-demo-widgets/tree/master/facebook-dropdown-clone) as the starting point 
 
 ## `FeaturedPage`
 - [ ] provide option to create new playlist from featured tracks.  **Note** : prior to implementation, check on the number of http requests this would potentially launch, ie, does the API require a call for each track, or can several tracks be added though a single API call ?
