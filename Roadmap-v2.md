@@ -113,6 +113,34 @@ import ShareIcon from "@material-ui/icons/Share";
 ## `FeaturedPage`
 - [ ] provide option to create new playlist from featured tracks.  **Note** : prior to implementation, check on the number of http requests this would potentially launch, ie, does the API require a call for each track, or can several tracks be added though a single API call ?
 
+## Spotify Playback State SDK
+
+Should I restore this ?  
+
+The reasons I took it out of v1:
+- this SDK is still experimental -> 1) it brings a lot javascript warnings and errors 2) will bring unstability and crashes to my app in the short term, resulting in non-stop maintenance until at least it reaches a stable version.
+- this SDK is very eager in terms of the extra numbers of HTTP requests, draining battery life in a breeze !  Why ? Although it is using websockets, the data this `tunnel` brings isn't in a format which is consistent with their Web API. So, to make up for that, I need to call the Web API to get consistent data formats for the playbackState's playing track information, and this, every time the app receives data via this experimental SDK.
+
+In any case, here is the code:
+
+in `SpotiftRemoteControl/index.jsx` 
+```
+import { DEVICE_NAME, useSpotifyWebPlaybackSDK } from "libs/spotify";
+import { getToken } from "utils/localStorage";
+import { fetchCurrentPlaybackState } from "_redux/footer/actions";
+...
+
+  useSpotifyWebPlaybackSDK({
+    deviceName: DEVICE_NAME,
+    token: getToken(),
+    onPlayerStateChanged: (playbackState) => {
+      //Normally, i would use the values of the `playbackState` object returned here, however, the Spotify Playback SDK is in BETA at this very moment, and the data is not consistent with the data provided through the Spotify Web API.  Therefore, I make here yet another request, just to get consistent data object types
+      dispatch(fetchCurrentPlaybackState());
+    },
+  });
+
+```
+
 ## PWA
 
 ### Offline capabilities
