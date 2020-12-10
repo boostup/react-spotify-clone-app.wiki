@@ -20,13 +20,20 @@ Using the spotify API, implement the following functionalities :
 
 ## `ItemPage` component
 
-This component must be composed of :
-
 - [ ] __If Item on display is a **playlist** __,
     - [ ] CRUD operations on playlist detailed information.  **Note**: user must be the owner of the playlist ot be able to do so though
 - [ ] __If Item on display is a **Album** __
     - [ ] CRUD operations must be disabled
     - [ ] Track reordering must be disabled
+
+    - [ ] data specific to album display :
+
+          - album_type
+          - genres -> [].join(",") just like `Artists` component
+          - artists
+          - label
+          - release_date
+          - tracks.items
 
 ## `TrackList` component
 
