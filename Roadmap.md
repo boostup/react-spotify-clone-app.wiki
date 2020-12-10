@@ -5,8 +5,8 @@
     - [ ] Sidebar
     - [ ] Footer/Remote Control
     - [ ] Login page
-    - [ ] Home page
-    - [ ] Featured page
+    - [x] Home page
+    - [x] Featured page
     - [x] Item page
     - [ ] Not found page
     - [ ] Search page
