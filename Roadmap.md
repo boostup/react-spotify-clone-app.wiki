@@ -9,7 +9,7 @@ Table of progress :
 |  Header | x  |   |
 |  Sidebar| x |   |
 |  Footer/Remote Control |   |   |
-|  Login page |   |   |
+|  Login page | x  |   |
 |  Home page | x  |   |
 |  Featured page | x  |   |
 |  Item page | x  |   |
