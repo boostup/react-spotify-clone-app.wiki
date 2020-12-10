@@ -73,7 +73,7 @@ import ContextualMenu from "components/ContextualMenu";
           - tracks.items
 
 ## `Sidebar` component
-- [ ] virtualize the list of options [working example 1: codesanbox](https://codesandbox.io/s/bvaughnreact-window-fixed-size-list-vertical-forked-6r7bu) | [working example 2: repo](https://github.com/boostup/material-ui-playground)
+- [ ] virtualize the list of options | [working example 1: codesanbox](https://codesandbox.io/s/bvaughnreact-window-fixed-size-list-vertical-forked-6r7bu) | [working example 2: repo](https://github.com/boostup/material-ui-playground)
 
 ## `TrackList` component
 
