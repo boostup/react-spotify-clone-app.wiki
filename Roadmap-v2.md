@@ -46,7 +46,27 @@ Using the spotify API, implement the following functionalities :
 ### More Icon actions 
 
 - [ ] Add to playlist -> a playlist selector must allow for this
+```
+import PlaylistAddIcon from "@material-ui/icons/PlaylistAdd";
+...
+
+          {
+            icon: PlaylistAddIcon,
+            title: "add to playlist... (in construction)",
+            fn: () => { },
+          },
+```
+
 - [ ] Copy track link to clipboard (React provides Synthetic events for this BTW) 
+```
+import ShareIcon from "@material-ui/icons/Share";
+...
+          {
+            icon: ShareIcon,
+            title: "copy link (in construction)",
+            fn: () => { },
+          },
+```
 
 ## `PlaylistSelector`
 
