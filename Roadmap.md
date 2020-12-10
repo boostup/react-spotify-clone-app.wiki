@@ -12,7 +12,7 @@ Table of progress :
 |  Sidebar| x |   |
 |  Footer |   |   |
 |  Remote Control |   |   |
-|  Remote Control Error Msg|   |   |
+|  Remote Control Error Msg| x  | x  |
 |  Login page | x  |   |
 |  Home page | x  |   |
 |  Featured page | x  |   |
