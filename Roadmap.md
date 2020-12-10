@@ -1,3 +1,5 @@
+for Roadmap v2 (additional features), [check this page](https://github.com/boostup/react-spotify-clone-app/wiki/Roadmap-v2)
+
 ## Mobile, Tablet & Touch
 
 App to be fully functional on mobile and tablet through responsive design
