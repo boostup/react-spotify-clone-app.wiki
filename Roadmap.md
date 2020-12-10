@@ -1,25 +1,25 @@
 for Roadmap v2 (additional features), [check this page](https://github.com/boostup/react-spotify-clone-app/wiki/Roadmap-v2)
 
+# Table of progress :
+
+| Section | Mobile  | Tablet  | Destop |
+|---------|:-------:|:-------:|:-------:|
+|  Header | x  | x  |x  |
+|  Sidebar| x | x  |x  |
+|  Footer | x  | x  |x  |
+|  Remote Control |   | x  |x  |
+|  Remote Control Error Msg| x  | x  |x  |
+|  Login page | x  | x  |x  |
+|  Home page | x  |  x |x  |
+|  Featured page | x  | x  |x  |
+|  Item page | x  | x  |x  |
+|  Not found page | x  | x  |x  |
+|  Search page | x  | x  |x  |
+|  User Lib page | x  | x  |x  |
+
 ## Mobile, Tablet & Touch
 
 App to be fully functional on mobile and tablet through responsive design
-
-Table of progress :
-
-| Section | Mobile  | Tablet  |
-|---------|:-------:|:-------:|
-|  Header | x  |   |
-|  Sidebar| x |   |
-|  Footer |   |   |
-|  Remote Control |   |   |
-|  Remote Control Error Msg| x  | x  |
-|  Login page | x  |   |
-|  Home page | x  |   |
-|  Featured page | x  |   |
-|  Item page | x  |   |
-|  Not found page | x  |   |
-|  Search page | x  |   |
-|  User Lib page | x  |   |
 
 - [ ] hover states: remove all hover states for playlist and album covers, tracks, etc 
 - [ ] have the virtual keyboard NOT appear on search page if search results are already in the page
