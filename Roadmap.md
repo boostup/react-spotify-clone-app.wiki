@@ -10,7 +10,9 @@ Table of progress :
 |---------|:-------:|:-------:|
 |  Header | x  |   |
 |  Sidebar| x |   |
-|  Footer/Remote Control |   |   |
+|  Footer |   |   |
+|  Remote Control |   |   |
+|  Remote Control Error Msg|   |   |
 |  Login page | x  |   |
 |  Home page | x  |   |
 |  Featured page | x  |   |
