@@ -74,8 +74,6 @@ Clicking this icon starts playing the playlist or album on display :
 
 - [x] __if Item on display is an **album** __, clicking on this toggle saves/unsaves it (according to the Spotify API)
 
-    - [ ] **Note**: this saved album will not actually show anywhere in the app, unless a new section of saved albums is available somewhere in the app => the API wrapper method `getMySavedAlbums` allows to easily obtain this list of albums.
-
 - [x] animate the heart svg on toggle ? 
 
 #### in `TrackRow`
@@ -83,8 +81,6 @@ Clicking this icon starts playing the playlist or album on display :
 
 ## `TrackList` component
 
-- [ ] virtualized list
-- [ ] have a `Selected` state for the track actually playing
 - [x] displays the tracks of the playlist or album on display
 
 ## `TrackRow` component
@@ -96,19 +92,10 @@ From any page that displays tracks, users can :
 ### More Icon actions 
 
 In order top-bottom: 
-- [ ] Add to playlist -> a playlist selector must allow for this
 - [x] Add to queue
 - [x] create new `featured` page 
     - [x] display track title radio was based on
     - [x] section to display the list of recommended tracks
-- [ ] Copy track link to clipboard (React provides Synthetic events for this BTW) 
-
-## `PlaylistSelector`
-- [ ] Display a list of user's owned playlists to chose from, for adding tracks to it
-- [ ] Provides the option to create a new playlist to add the tracks to
-
-## `FeaturedPage`
-- [ ] provide option to create new playlist from featured tracks.  **Note** : prior to implementation, check on the number of http requests this would potentially launch, ie, does the API require a call for each track, or can several tracks be added though a single API call ?
 
 ## `UserLibraryPage`
 - this page displays:
