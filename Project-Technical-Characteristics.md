@@ -6,8 +6,11 @@
 
 - **Fine-grain exception handling** : Any exception thrown during runtime, including API calls exceptions, are handled gracefully and in a user-friendly fashion.
 
-- **Spotify Login** + integration of **Web API** & **PlaybackState SDK** (in Beta as I write this on 20/11/2020)
+- **Spotify API**
+    - Spotify Auth Code Flow
+<a title="Spotify Auth Code Flow" href="https://imgbb.com/RPSQ6mk"><img src="https://i.ibb.co/q9nmgf3/Spotify-Authorization-Code-Flow.png" alt="Spotify-Authorization-Code-Flow" border="0"></a><p><a href="https://developer.spotify.com/documentation/general/guides/authorization/code-flow/">Source</a></p>
+    - integration of **Web API** & **PlaybackState SDK** (in Beta as I write this on 20/11/2020)
 
-- Responsive design and touch friendly (👷 under construction)
+- Responsive design and touch friendly
 
-- **PWA** : has offline capabilities such as CRUD operations on playlists which synchronize with the realtime cloud-based Firestore (🚧 under construction)
+- **PWA** : has offline capabilities such as CRUD operations on playlists which synchronize with the realtime cloud-based Firestore 
