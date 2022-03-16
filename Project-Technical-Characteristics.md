@@ -13,4 +13,3 @@
 
 - Responsive design and touch friendly
 
-- **PWA** : has offline capabilities such as CRUD operations on playlists which synchronize with the realtime cloud-based Firestore 
