@@ -1,3 +1,6 @@
+## Migrations
+- [ ] MUI (Material-UI) v4 to v5 : [official migration guide](https://mui.com/guides/migration-v4/)
+
 ## `ItemPage` component
 
 - [ ] __If Item on display is a **playlist** __,
